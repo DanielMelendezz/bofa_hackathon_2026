@@ -1,11 +1,13 @@
+from __future__ import annotations
+
 import os
 import json
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-_client: chromadb.PersistentClient | None = None
-_collection: chromadb.Collection | None = None
-_embedder: SentenceTransformer | None = None
+_client: object | None = None
+_collection: object | None = None
+_embedder: object | None = None
 
 
 def get_embedder() -> SentenceTransformer:
