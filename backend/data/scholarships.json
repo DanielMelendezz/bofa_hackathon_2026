@@ -1,0 +1,1106 @@
+[
+  {
+    "id": "gates-millennium",
+    "name": "Gates Millennium Scholars Program",
+    "organization": "Bill & Melinda Gates Foundation",
+    "amount": "Full cost of attendance (renewable)",
+    "deadline": "January 15",
+    "description": "Provides outstanding minority students with full scholarship funding for undergraduate and graduate education. Focuses on leadership and community service alongside academics.",
+    "requirements": [
+      "African American, American Indian/Alaska Native, Asian Pacific Islander American, or Hispanic American",
+      "Minimum 3.3 cumulative GPA",
+      "Demonstrated financial need (Pell Grant eligible)",
+      "US citizen, national, or legal permanent resident",
+      "High school senior entering college for first time"
+    ],
+    "url": "https://www.gmsp.org",
+    "tags": ["minority", "need-based", "full-ride", "leadership", "undergraduate", "african-american", "hispanic", "native-american", "asian-american"]
+  },
+  {
+    "id": "coca-cola-scholars",
+    "name": "Coca-Cola Scholars Program",
+    "organization": "Coca-Cola Scholars Foundation",
+    "amount": "$20,000",
+    "deadline": "October 31",
+    "description": "One of the most prestigious national scholarship programs recognizing exceptional high school seniors for their leadership, service, and academic achievement.",
+    "requirements": [
+      "US citizen, permanent resident, temporary resident, refugee, asylum seeker, Cuban-Haitian entrant, or humanitarian parolee",
+      "High school senior in the current academic year",
+      "Minimum 3.0 GPA",
+      "Strong record of community service and leadership"
+    ],
+    "url": "https://www.coca-colascholarsfoundation.org",
+    "tags": ["merit", "leadership", "community-service", "high-school-senior", "national"]
+  },
+  {
+    "id": "dell-scholars",
+    "name": "Dell Scholars Program",
+    "organization": "Michael & Susan Dell Foundation",
+    "amount": "$20,000 + laptop, textbook credits, support resources",
+    "deadline": "December 1",
+    "description": "Supports motivated students who have overcome significant obstacles and demonstrate the potential to succeed in college. Focuses on first-generation and low-income students.",
+    "requirements": [
+      "Participant in an approved college readiness program for at least 2 years",
+      "Minimum 2.4 GPA",
+      "Demonstrable financial need",
+      "US citizen or permanent resident",
+      "High school senior planning to enroll in a bachelor's degree program",
+      "First-generation college student preferred"
+    ],
+    "url": "https://www.dellscholars.org",
+    "tags": ["first-gen", "need-based", "underrepresented", "high-school-senior", "stem"]
+  },
+  {
+    "id": "jack-kent-cooke",
+    "name": "Jack Kent Cooke Foundation College Scholarship",
+    "organization": "Jack Kent Cooke Foundation",
+    "amount": "Up to $55,000/year",
+    "deadline": "November 20",
+    "description": "One of the largest private scholarship programs in the US for high-achieving students with significant financial need. Provides holistic support throughout college.",
+    "requirements": [
+      "High school senior with exceptional academic ability",
+      "Minimum 3.5 GPA",
+      "Financial need (family income typically under $95,000)",
+      "US citizen or permanent resident",
+      "SAT 1200+ or ACT 26+"
+    ],
+    "url": "https://www.jkcf.org",
+    "tags": ["merit", "need-based", "high-achieving", "high-school-senior", "national", "full-ride"]
+  },
+  {
+    "id": "questbridge-national",
+    "name": "QuestBridge National College Match",
+    "organization": "QuestBridge",
+    "amount": "Full four-year scholarship (varies by partner school)",
+    "deadline": "September 26",
+    "description": "Connects high-achieving, low-income students with full four-year scholarships to the nation's best colleges. Partners include Yale, Stanford, MIT, and 47 other top schools.",
+    "requirements": [
+      "High school senior",
+      "Low-income background (typically family income under $65,000)",
+      "GPA of 3.5+ strongly preferred",
+      "Strong standardized test scores",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.questbridge.org",
+    "tags": ["need-based", "merit", "full-ride", "high-school-senior", "low-income", "underrepresented"]
+  },
+  {
+    "id": "ron-brown-scholar",
+    "name": "Ron Brown Scholar Program",
+    "organization": "Ron Brown Scholar Fund",
+    "amount": "$10,000/year (renewable for 4 years)",
+    "deadline": "January 9",
+    "description": "Supports African American high school seniors who demonstrate exceptional academic achievement, leadership, and community service. Named in honor of Secretary of Commerce Ron Brown.",
+    "requirements": [
+      "African American high school senior",
+      "US citizen or permanent resident",
+      "Strong academic record and test scores",
+      "Demonstrated community service and leadership",
+      "Financial need considered"
+    ],
+    "url": "https://www.ronbrown.org",
+    "tags": ["african-american", "minority", "merit", "leadership", "community-service", "high-school-senior"]
+  },
+  {
+    "id": "national-merit",
+    "name": "National Merit Scholarship",
+    "organization": "National Merit Scholarship Corporation",
+    "amount": "$2,500 (National Merit) or more via corporate/college sponsors",
+    "deadline": "Based on PSAT/NMSQT scores (junior year)",
+    "description": "Recognizes academically talented high school students. Finalists compete for National Merit Scholarships and additional corporate/college-sponsored awards.",
+    "requirements": [
+      "US citizen or intend to become citizen",
+      "High school student taking PSAT/NMSQT in junior year",
+      "High PSAT/NMSQT Selection Index score (top ~1% nationally)",
+      "Strong academic record",
+      "Planning to enroll full-time in college"
+    ],
+    "url": "https://www.nationalmerit.org",
+    "tags": ["merit", "high-school-senior", "national", "academic-excellence"]
+  },
+  {
+    "id": "barry-goldwater",
+    "name": "Barry Goldwater Scholarship",
+    "organization": "Barry Goldwater Scholarship and Excellence in Education Foundation",
+    "amount": "Up to $7,500/year",
+    "deadline": "January (institutional deadline)",
+    "description": "The premier undergraduate scholarship for students pursuing careers in mathematics, the natural sciences, or engineering. Recognizes outstanding research potential.",
+    "requirements": [
+      "US citizen or permanent resident",
+      "College sophomore or junior",
+      "Minimum 3.0 GPA (3.9+ competitive)",
+      "STEM major (natural sciences, mathematics, or engineering)",
+      "Intent to pursue a research career",
+      "Nominated by college/university"
+    ],
+    "url": "https://goldwaterscholarship.gov",
+    "tags": ["stem", "research", "merit", "undergraduate", "mathematics", "engineering", "natural-sciences"]
+  },
+  {
+    "id": "truman-scholarship",
+    "name": "Harry S. Truman Scholarship",
+    "organization": "Harry S. Truman Scholarship Foundation",
+    "amount": "$30,000 for graduate study",
+    "deadline": "February (institutional deadline)",
+    "description": "Supports students committed to careers in government, public service, or non-profit sectors. Covers graduate school costs and provides leadership development.",
+    "requirements": [
+      "US citizen or US national",
+      "College junior",
+      "Minimum 3.0 GPA",
+      "Commitment to a career in public service",
+      "Nominated by college/university"
+    ],
+    "url": "https://www.truman.gov",
+    "tags": ["public-service", "government", "nonprofit", "leadership", "graduate", "junior"]
+  },
+  {
+    "id": "udall-scholarship",
+    "name": "Udall Undergraduate Scholarship",
+    "organization": "Udall Foundation",
+    "amount": "$7,000",
+    "deadline": "March (institutional deadline)",
+    "description": "Awards students committed to careers related to the environment, tribal public policy, or Native American health care. Named in honor of Congressman Mo Udall.",
+    "requirements": [
+      "US citizen, national, or permanent resident",
+      "College sophomore or junior",
+      "Minimum 3.0 GPA",
+      "Commitment to environmental issues OR Native American/Alaska Native student committed to tribal policy or health care",
+      "Nominated by college/university"
+    ],
+    "url": "https://www.udall.gov",
+    "tags": ["environment", "native-american", "public-service", "undergraduate", "sophomore", "junior"]
+  },
+  {
+    "id": "hispanic-scholarship-fund",
+    "name": "HSF Scholarship",
+    "organization": "Hispanic Scholarship Fund",
+    "amount": "$500 – $5,000",
+    "deadline": "February 15",
+    "description": "Empowers Hispanic American students pursuing higher education. Awards thousands of scholarships annually to students at all academic levels.",
+    "requirements": [
+      "Hispanic/Latino heritage",
+      "US citizen, permanent resident, or DACA recipient",
+      "Minimum 3.0 GPA",
+      "Enrolled or planning to enroll full-time in a degree-granting program",
+      "Financial need considered"
+    ],
+    "url": "https://www.hsf.net",
+    "tags": ["hispanic", "latino", "minority", "need-based", "undergraduate", "graduate"]
+  },
+  {
+    "id": "uncf-scholarship",
+    "name": "UNCF Scholarships",
+    "organization": "United Negro College Fund (UNCF)",
+    "amount": "Varies ($500 – $10,000+)",
+    "deadline": "Varies by program",
+    "description": "UNCF administers over 400 scholarship programs for African American students. Awards are available at the high school, undergraduate, and graduate levels.",
+    "requirements": [
+      "African American",
+      "US citizen or permanent resident",
+      "Minimum 2.5 GPA (varies by program)",
+      "Financial need demonstrated",
+      "Enrolled in an accredited US college or university"
+    ],
+    "url": "https://uncf.org/scholarships",
+    "tags": ["african-american", "minority", "need-based", "undergraduate", "graduate", "hbcu"]
+  },
+  {
+    "id": "asian-pacific-fund",
+    "name": "Asian & Pacific Islander American Scholarship Fund",
+    "organization": "APIASF",
+    "amount": "$2,500 – $20,000",
+    "deadline": "January 9",
+    "description": "Supports Asian and Pacific Islander American students who demonstrate academic achievement, leadership, and community involvement.",
+    "requirements": [
+      "Asian and/or Pacific Islander American heritage",
+      "US citizen, national, or permanent resident",
+      "Minimum 2.7 GPA",
+      "Enrolled or planning to enroll full-time as an undergraduate",
+      "Demonstrated financial need"
+    ],
+    "url": "https://www.apiasf.org",
+    "tags": ["asian-american", "pacific-islander", "minority", "need-based", "undergraduate"]
+  },
+  {
+    "id": "american-indian-college-fund",
+    "name": "American Indian College Fund Scholarship",
+    "organization": "American Indian College Fund",
+    "amount": "Varies ($1,000 – $20,000)",
+    "deadline": "May 31",
+    "description": "Provides scholarships to American Indian and Alaska Native students attending tribal colleges, universities, and mainstream institutions.",
+    "requirements": [
+      "American Indian or Alaska Native tribal member or descendant",
+      "Enrolled in an accredited college or university",
+      "Minimum 2.0 GPA (higher preferred)",
+      "US citizen",
+      "Financial need demonstrated"
+    ],
+    "url": "https://collegefund.org",
+    "tags": ["native-american", "alaska-native", "indigenous", "tribal", "minority", "need-based", "undergraduate"]
+  },
+  {
+    "id": "society-of-women-engineers",
+    "name": "SWE Scholarship Program",
+    "organization": "Society of Women Engineers",
+    "amount": "$1,000 – $15,000",
+    "deadline": "February 15",
+    "description": "Supports women pursuing STEM degrees. Offers over 300 scholarships annually for incoming freshmen, current undergraduates, and graduate students.",
+    "requirements": [
+      "Identifies as a woman",
+      "Enrolled or planning to enroll in an ABET-accredited engineering or computer science program",
+      "US citizen or permanent resident (for most awards)",
+      "Minimum 3.0 GPA (for current students)"
+    ],
+    "url": "https://swe.org/scholarships",
+    "tags": ["women", "stem", "engineering", "computer-science", "undergraduate", "graduate"]
+  },
+  {
+    "id": "google-generation-scholarship",
+    "name": "Generation Google Scholarship",
+    "organization": "Google",
+    "amount": "$10,000",
+    "deadline": "December",
+    "description": "Supports students from underrepresented groups who are pursuing degrees in computer science or related fields. Also provides mentorship and internship opportunities.",
+    "requirements": [
+      "Currently enrolled in a bachelor's or graduate degree program",
+      "Computer science, computer engineering, or closely related technical field major",
+      "Underrepresented group in tech (women, Black, Hispanic/Latinx, Native American, or students with disabilities)",
+      "Minimum 3.0 GPA",
+      "Demonstrated leadership and passion for technology"
+    ],
+    "url": "https://buildyourfuture.withgoogle.com/scholarships",
+    "tags": ["stem", "computer-science", "women", "minority", "technology", "undergraduate", "graduate", "engineering"]
+  },
+  {
+    "id": "microsoft-scholarship",
+    "name": "Microsoft Scholarship Program",
+    "organization": "Microsoft",
+    "amount": "Full tuition",
+    "deadline": "February",
+    "description": "Supports students who demonstrate a passion for technology and innovative thinking. Includes a paid summer internship at Microsoft.",
+    "requirements": [
+      "Currently enrolled full-time in a bachelor's degree program",
+      "Computer science, computer engineering, or related STEM major",
+      "Sophomore or junior",
+      "Minimum 3.0 GPA",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://careers.microsoft.com/students/us/en/usscholarshipprogram",
+    "tags": ["stem", "computer-science", "technology", "engineering", "undergraduate", "sophomore", "junior"]
+  },
+  {
+    "id": "palantir-women-tech",
+    "name": "Palantir Women in Technology Scholarship",
+    "organization": "Palantir Technologies",
+    "amount": "$10,000",
+    "deadline": "April",
+    "description": "Supports women pursuing careers in technology. Recognizes outstanding women in STEM fields and includes a tech summit invitation.",
+    "requirements": [
+      "Identifies as a woman",
+      "Enrolled in a bachelor's degree program",
+      "STEM major (computer science, engineering, mathematics, or related)",
+      "Sophomore, junior, or senior year",
+      "Demonstrated interest in technology and data analysis"
+    ],
+    "url": "https://www.palantir.com/careers/students/scholarship/women-in-technology",
+    "tags": ["women", "stem", "technology", "computer-science", "data-science", "undergraduate"]
+  },
+  {
+    "id": "nsbe-scholarship",
+    "name": "NSBE Scholarship Program",
+    "organization": "National Society of Black Engineers",
+    "amount": "$1,000 – $10,000",
+    "deadline": "March 31",
+    "description": "Supports Black engineering students through multiple scholarship programs. Recognizes academic excellence, leadership, and NSBE membership.",
+    "requirements": [
+      "African American",
+      "Enrolled in an accredited engineering or engineering technology program",
+      "NSBE member",
+      "Minimum 2.5 GPA",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.nsbe.org/programs/scholarships",
+    "tags": ["african-american", "minority", "engineering", "stem", "undergraduate", "graduate"]
+  },
+  {
+    "id": "shpe-scholarship",
+    "name": "SHPE Foundation Scholarship",
+    "organization": "Society of Hispanic Professional Engineers",
+    "amount": "$1,000 – $5,000",
+    "deadline": "April 1",
+    "description": "Awards scholarships to Hispanic students pursuing STEM degrees at the undergraduate and graduate level. Recognizes academic achievement and community involvement.",
+    "requirements": [
+      "Hispanic/Latino heritage",
+      "Enrolled in a STEM degree program",
+      "SHPE member",
+      "Minimum 2.75 GPA",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.shpe.org/scholarships",
+    "tags": ["hispanic", "latino", "stem", "engineering", "minority", "undergraduate", "graduate"]
+  },
+  {
+    "id": "buick-achievers",
+    "name": "Buick Achievers Scholarship Program",
+    "organization": "GM Foundation / Buick",
+    "amount": "Up to $25,000/year",
+    "deadline": "February",
+    "description": "Supports students pursuing degrees in engineering, technology, design, and business who are passionate about cars and innovation.",
+    "requirements": [
+      "US citizen or permanent resident",
+      "High school senior or current undergraduate",
+      "Engineering, technology, computer science, design, or business major",
+      "Minimum 3.0 GPA",
+      "Demonstrated community involvement",
+      "Financial need considered"
+    ],
+    "url": "https://www.buickachievers.com",
+    "tags": ["engineering", "technology", "stem", "business", "need-based", "undergraduate"]
+  },
+  {
+    "id": "davidson-fellows",
+    "name": "Davidson Fellows Scholarship",
+    "organization": "Davidson Institute",
+    "amount": "$10,000, $25,000, or $50,000",
+    "deadline": "February 13",
+    "description": "Recognizes extraordinary young people 18 and under who have completed a significant piece of work in science, technology, engineering, math, literature, music, philosophy, or outside the box.",
+    "requirements": [
+      "18 years old or younger at time of application",
+      "US citizen or permanent resident",
+      "Completed a significant project or body of work",
+      "STEM, literature, music, philosophy, or 'outside the box' categories"
+    ],
+    "url": "https://www.davidsongifted.org/fellows-scholarship",
+    "tags": ["merit", "research", "stem", "arts", "music", "gifted", "high-school", "young-scholars"]
+  },
+  {
+    "id": "regeneron-sts",
+    "name": "Regeneron Science Talent Search",
+    "organization": "Society for Science / Regeneron",
+    "amount": "$25,000 – $250,000",
+    "deadline": "November",
+    "description": "The nation's oldest and most prestigious science and math competition for high school seniors. Recognizes original scientific research by students.",
+    "requirements": [
+      "High school senior",
+      "US citizen, permanent resident, or student at a US high school",
+      "Original independent research project in STEM",
+      "Strong STEM academic record"
+    ],
+    "url": "https://www.societyforscience.org/regeneron-sts",
+    "tags": ["stem", "research", "science", "mathematics", "high-school-senior", "competition"]
+  },
+  {
+    "id": "point-foundation",
+    "name": "Point Foundation Scholarship",
+    "organization": "Point Foundation",
+    "amount": "Up to full cost of attendance (average $13,700/year)",
+    "deadline": "January",
+    "description": "Empowers promising LGBTQ+ students to achieve their full academic and leadership potential. Includes mentorship, community, and professional development.",
+    "requirements": [
+      "LGBTQ+ identifying student",
+      "US citizen or permanent resident",
+      "Enrolled or accepted to an accredited college or university",
+      "Demonstrated leadership and service to LGBTQ+ community",
+      "Financial need demonstrated"
+    ],
+    "url": "https://pointfoundation.org",
+    "tags": ["lgbtq", "need-based", "leadership", "community-service", "undergraduate", "graduate"]
+  },
+  {
+    "id": "horatio-alger",
+    "name": "Horatio Alger National Scholarship",
+    "organization": "Horatio Alger Association",
+    "amount": "$25,000",
+    "deadline": "October 25",
+    "description": "Assists high school students who have faced and overcome great obstacles in their young lives. Emphasizes grit, perseverance, and integrity alongside academic achievement.",
+    "requirements": [
+      "US citizen",
+      "High school senior",
+      "Minimum 2.0 GPA",
+      "Demonstrated financial need (family income under $55,000)",
+      "Involvement in co-curricular or community activities",
+      "Demonstrated perseverance in overcoming adversity"
+    ],
+    "url": "https://horatioalger.org",
+    "tags": ["need-based", "adversity", "high-school-senior", "community-service", "low-income"]
+  },
+  {
+    "id": "elks-national",
+    "name": "Elks National Foundation Most Valuable Student Scholarship",
+    "organization": "Elks National Foundation",
+    "amount": "$1,000 – $12,500/year",
+    "deadline": "November 12",
+    "description": "One of the largest scholarship competitions open to US citizens. Awards based on scholarship, leadership, and financial need.",
+    "requirements": [
+      "US citizen",
+      "High school senior",
+      "Minimum 2.0 GPA (highly competitive at 3.5+)",
+      "Demonstrated leadership",
+      "Financial need considered"
+    ],
+    "url": "https://www.elks.org/scholars",
+    "tags": ["merit", "leadership", "need-based", "high-school-senior", "national"]
+  },
+  {
+    "id": "gilman-international",
+    "name": "Benjamin A. Gilman International Scholarship",
+    "organization": "US Department of State / IIE",
+    "amount": "Up to $5,000 (up to $8,000 for critical languages)",
+    "deadline": "Varies (October and March cycles)",
+    "description": "Enables students of limited financial means to study abroad, expanding opportunity for underrepresented students in international education.",
+    "requirements": [
+      "US citizen",
+      "Undergraduate student",
+      "Pell Grant recipient (financial need required)",
+      "Planning to study abroad for at least 4 weeks",
+      "Enrolled at an accredited US institution"
+    ],
+    "url": "https://www.gilmanscholarship.org",
+    "tags": ["study-abroad", "need-based", "international", "undergraduate", "pell-grant"]
+  },
+  {
+    "id": "boren-scholarship",
+    "name": "Boren Scholarship",
+    "organization": "National Security Education Program / NSEP",
+    "amount": "Up to $20,000",
+    "deadline": "January",
+    "description": "Supports US undergraduates studying less commonly taught languages in world regions critical to US national security. Recipients commit to federal government service.",
+    "requirements": [
+      "US citizen",
+      "Undergraduate student",
+      "Planning to study abroad in Africa, Asia, Central/Eastern Europe, Eurasia, Latin America, or the Middle East",
+      "Studying a critical language",
+      "Willingness to work in federal government for at least 1 year after graduation"
+    ],
+    "url": "https://www.borenawards.org",
+    "tags": ["national-security", "study-abroad", "languages", "government", "international", "undergraduate"]
+  },
+  {
+    "id": "pat-tillman",
+    "name": "Pat Tillman Foundation Scholarship",
+    "organization": "Pat Tillman Foundation",
+    "amount": "Up to $25,000/year",
+    "deadline": "November",
+    "description": "Supports US military veterans and active-duty service members and their spouses pursuing higher education. Emphasizes leadership and impact.",
+    "requirements": [
+      "US military veteran or active duty service member, OR surviving spouse or child of fallen service member",
+      "Enrolled or accepted full-time in an accredited undergraduate, graduate, or post-baccalaureate program",
+      "Demonstrated academic achievement",
+      "Strong leadership and community impact"
+    ],
+    "url": "https://pattillmanfoundation.org",
+    "tags": ["military", "veteran", "active-duty", "leadership", "undergraduate", "graduate"]
+  },
+  {
+    "id": "american-legion-oratorical",
+    "name": "American Legion National High School Oratorical Scholarship",
+    "organization": "The American Legion",
+    "amount": "$18,000 – $25,000",
+    "deadline": "Varies by local post",
+    "description": "A scholarship competition focused on constitutional knowledge and the ability to speak and think clearly. Tests knowledge of the US Constitution through prepared and extemporaneous speeches.",
+    "requirements": [
+      "US citizen",
+      "High school student under 20 years old",
+      "Enrolled in high school during the contest season",
+      "Ability to give a prepared oration and extemporaneous speech on the US Constitution"
+    ],
+    "url": "https://www.legion.org/scholarships/oratorical",
+    "tags": ["high-school", "speech", "constitution", "competition", "national"]
+  },
+  {
+    "id": "burger-king-scholars",
+    "name": "Burger King Scholars Program",
+    "organization": "Burger King McLamore Foundation",
+    "amount": "$1,000 – $50,000",
+    "deadline": "December 15",
+    "description": "Open to high school seniors, Burger King employees, and employees' children. Awards based on work experience, academic performance, extracurricular activities, and financial need.",
+    "requirements": [
+      "US, Canada, or Puerto Rico citizen",
+      "High school senior",
+      "Minimum 2.5 GPA",
+      "Work experience (part-time job or Burger King employee preferred)",
+      "Financial need demonstrated"
+    ],
+    "url": "https://www.bkmclamorefoundation.org",
+    "tags": ["high-school-senior", "work-experience", "need-based", "merit"]
+  },
+  {
+    "id": "ge-reagan",
+    "name": "GE-Reagan Foundation Scholarship",
+    "organization": "GE Foundation / Ronald Reagan Presidential Foundation",
+    "amount": "$10,000/year (renewable for 4 years)",
+    "deadline": "January 5",
+    "description": "Recognizes outstanding students who demonstrate strength of character, leadership, drive, citizenship, and financial need as embodied by President Reagan's life.",
+    "requirements": [
+      "US citizen",
+      "High school senior",
+      "Minimum 3.0 GPA",
+      "Demonstrated leadership and community service",
+      "Financial need demonstrated",
+      "Planning to pursue a 4-year bachelor's degree"
+    ],
+    "url": "https://www.reaganfoundation.org/education/scholarship-programs/ge-reagan-foundation-scholarship-program",
+    "tags": ["leadership", "community-service", "need-based", "merit", "high-school-senior"]
+  },
+  {
+    "id": "acs-scholars",
+    "name": "ACS Scholars Program",
+    "organization": "American Chemical Society",
+    "amount": "Up to $5,000/year",
+    "deadline": "March 1",
+    "description": "Supports underrepresented minority students pursuing degrees in chemistry or chemistry-related fields.",
+    "requirements": [
+      "African American, Hispanic, or American Indian",
+      "US citizen or permanent resident",
+      "Minimum 3.0 GPA",
+      "Chemistry, biochemistry, chemical engineering, or closely related major",
+      "Full-time undergraduate student",
+      "Financial need demonstrated"
+    ],
+    "url": "https://www.acs.org/scholars",
+    "tags": ["chemistry", "stem", "minority", "african-american", "hispanic", "native-american", "need-based", "undergraduate"]
+  },
+  {
+    "id": "ieee-foundation",
+    "name": "IEEE Foundation Scholarships",
+    "organization": "IEEE Foundation",
+    "amount": "$1,000 – $10,000",
+    "deadline": "Varies by program",
+    "description": "Supports students pursuing electrical engineering, computer engineering, and related fields. Multiple awards available for undergraduates and graduates.",
+    "requirements": [
+      "Enrolled in electrical engineering, computer engineering, or related field",
+      "IEEE student member (for most programs)",
+      "Minimum 3.0 GPA",
+      "Demonstrated academic achievement and leadership"
+    ],
+    "url": "https://www.ieee.org/membership/students/scholarships.html",
+    "tags": ["electrical-engineering", "computer-engineering", "stem", "undergraduate", "graduate"]
+  },
+  {
+    "id": "nacme-scholarship",
+    "name": "NACME Scholarship",
+    "organization": "National Action Council for Minorities in Engineering",
+    "amount": "$2,500/year",
+    "deadline": "Varies",
+    "description": "Supports underrepresented minority students pursuing engineering degrees. Partners with leading engineering schools across the US.",
+    "requirements": [
+      "African American, Hispanic/Latino, or Native American",
+      "Enrolled in an engineering degree program at a NACME partner institution",
+      "US citizen or permanent resident",
+      "Minimum 2.8 GPA",
+      "Full-time undergraduate student"
+    ],
+    "url": "https://www.nacme.org/scholarships",
+    "tags": ["engineering", "stem", "minority", "african-american", "hispanic", "native-american", "undergraduate"]
+  },
+  {
+    "id": "tylenol-scholarship",
+    "name": "Tylenol Future Care Scholarship",
+    "organization": "Tylenol / Johnson & Johnson",
+    "amount": "$5,000 – $10,000",
+    "deadline": "June 30",
+    "description": "Supports students pursuing healthcare and medical careers. Recognizes students who demonstrate commitment to caring for others.",
+    "requirements": [
+      "US citizen or permanent resident",
+      "College sophomore, junior, or senior",
+      "Healthcare-related major (medicine, nursing, pharmacy, public health, etc.)",
+      "Minimum 3.0 GPA",
+      "Community service or volunteer experience in healthcare"
+    ],
+    "url": "https://www.tylenol.com/news/scholarship",
+    "tags": ["healthcare", "nursing", "medicine", "public-health", "community-service", "undergraduate"]
+  },
+  {
+    "id": "cvs-health-scholarship",
+    "name": "CVS Health Foundation Scholarship",
+    "organization": "CVS Health Foundation",
+    "amount": "$5,000",
+    "deadline": "March",
+    "description": "Supports students pursuing pharmacy, healthcare, and life sciences degrees who are committed to improving patient health.",
+    "requirements": [
+      "US citizen",
+      "Enrolled in a pharmacy, health science, or life science program",
+      "Minimum 3.0 GPA",
+      "Financial need demonstrated",
+      "Community service experience"
+    ],
+    "url": "https://cvshealth.com/social-responsibility/philanthropy/scholarships",
+    "tags": ["pharmacy", "healthcare", "life-sciences", "need-based", "undergraduate"]
+  },
+  {
+    "id": "aicpa-foundation",
+    "name": "AICPA Foundation Scholarship for Minority Accounting Students",
+    "organization": "AICPA Foundation",
+    "amount": "Up to $5,000/year",
+    "deadline": "March 1",
+    "description": "Supports minority students pursuing accounting degrees and CPA licensure. Helps diversify the accounting profession.",
+    "requirements": [
+      "African American, Hispanic, Native American, or Pacific Islander",
+      "Full-time undergraduate (sophomore or above) or graduate student",
+      "Accounting major",
+      "Minimum 3.3 GPA",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.aicpa-cima.com/career-resources/scholarships",
+    "tags": ["accounting", "business", "finance", "minority", "african-american", "hispanic", "native-american", "undergraduate", "graduate"]
+  },
+  {
+    "id": "national-ffa",
+    "name": "National FFA Organization Scholarship",
+    "organization": "National FFA Organization",
+    "amount": "$300 – $25,000",
+    "deadline": "February",
+    "description": "Awards hundreds of scholarships to FFA members pursuing higher education, primarily in agriculture, food, and natural resources.",
+    "requirements": [
+      "Active FFA member",
+      "High school senior or recent graduate",
+      "Planning to enroll in an agricultural or related program",
+      "Demonstrated leadership through FFA"
+    ],
+    "url": "https://www.ffa.org/participate/grants-and-scholarships/scholarships",
+    "tags": ["agriculture", "ffa", "rural", "leadership", "high-school-senior"]
+  },
+  {
+    "id": "jack-and-jill",
+    "name": "Jack and Jill of America Foundation Scholarship",
+    "organization": "Jack and Jill of America Foundation",
+    "amount": "$1,500 – $2,500",
+    "deadline": "March",
+    "description": "Supports African American high school seniors in their pursuit of higher education and community engagement.",
+    "requirements": [
+      "African American",
+      "High school senior",
+      "US citizen",
+      "Minimum 3.0 GPA",
+      "Community service involvement",
+      "Financial need considered"
+    ],
+    "url": "https://jackandjillfoundation.org",
+    "tags": ["african-american", "minority", "high-school-senior", "community-service", "need-based"]
+  },
+  {
+    "id": "afcea-stem",
+    "name": "AFCEA STEM Scholarship",
+    "organization": "Armed Forces Communications and Electronics Association",
+    "amount": "$2,500 – $5,000",
+    "deadline": "February 28 and October 31",
+    "description": "Supports US students pursuing STEM degrees with a focus on communications, IT, intelligence, cybersecurity, and related fields.",
+    "requirements": [
+      "US citizen",
+      "Sophomore, junior, or senior in a STEM program",
+      "Minimum 3.0 GPA",
+      "Studying computer science, electrical engineering, cybersecurity, intelligence, or related technical field",
+      "Demonstrated commitment to STEM and national service"
+    ],
+    "url": "https://www.afcea.org/site/scholarships",
+    "tags": ["stem", "cybersecurity", "computer-science", "electrical-engineering", "national-security", "undergraduate"]
+  },
+  {
+    "id": "thurgood-marshall",
+    "name": "Thurgood Marshall College Fund Scholarship",
+    "organization": "Thurgood Marshall College Fund",
+    "amount": "Varies ($1,000 – $12,500)",
+    "deadline": "March",
+    "description": "Supports students attending HBCU (Historically Black Colleges and Universities) member schools and public HBCUs. Recognizes academic achievement and community leadership.",
+    "requirements": [
+      "Full-time student at a Thurgood Marshall College Fund member school (HBCU)",
+      "Minimum 3.0 GPA",
+      "US citizen",
+      "Financial need demonstrated",
+      "Community leadership"
+    ],
+    "url": "https://www.tmcf.org/students-alumni/scholarship",
+    "tags": ["african-american", "hbcu", "need-based", "leadership", "undergraduate"]
+  },
+  {
+    "id": "women-in-cybersecurity",
+    "name": "Women in Cybersecurity (WiCyS) Scholarship",
+    "organization": "Women in CyberSecurity",
+    "amount": "$2,500",
+    "deadline": "December",
+    "description": "Supports women pursuing cybersecurity degrees and careers. Includes conference participation and mentorship.",
+    "requirements": [
+      "Identifies as a woman",
+      "Full-time student in a cybersecurity, computer science, or IT degree program",
+      "Minimum 3.2 GPA",
+      "Demonstrated interest in cybersecurity career",
+      "WiCyS student member"
+    ],
+    "url": "https://www.wicys.org/initiatives/wicys-scholarship",
+    "tags": ["women", "cybersecurity", "stem", "computer-science", "undergraduate", "graduate"]
+  },
+  {
+    "id": "amazon-future-engineer",
+    "name": "Amazon Future Engineer Scholarship",
+    "organization": "Amazon",
+    "amount": "$40,000 ($10,000/year for 4 years) + internship offer",
+    "deadline": "January",
+    "description": "Supports students from underrepresented and underserved communities pursuing computer science. Scholarship is paired with a guaranteed Amazon internship.",
+    "requirements": [
+      "High school senior",
+      "Underrepresented in computer science",
+      "Minimum 3.0 GPA",
+      "Planning to major in computer science",
+      "Financial need demonstrated",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.amazonfutureengineer.com/scholarships",
+    "tags": ["computer-science", "stem", "underrepresented", "need-based", "high-school-senior", "internship", "technology"]
+  },
+  {
+    "id": "abb-ie-scholarship",
+    "name": "ABB & IE Scholarship",
+    "organization": "Institute of Industrial and Systems Engineers / ABB",
+    "amount": "$4,000",
+    "deadline": "November 15",
+    "description": "Supports undergraduate industrial engineering students who demonstrate outstanding academic achievement and leadership.",
+    "requirements": [
+      "US citizen or permanent resident",
+      "Undergraduate junior or senior",
+      "Industrial engineering major",
+      "Minimum 3.4 GPA",
+      "IISE member",
+      "Demonstrated leadership"
+    ],
+    "url": "https://www.iise.org/details.aspx?id=857",
+    "tags": ["engineering", "industrial-engineering", "stem", "undergraduate", "junior", "senior"]
+  },
+  {
+    "id": "national-urban-league",
+    "name": "National Urban League Scholarship",
+    "organization": "National Urban League",
+    "amount": "$2,500 – $5,000",
+    "deadline": "April",
+    "description": "Supports African American students demonstrating academic excellence and community involvement. Part of the Urban League's mission to empower communities.",
+    "requirements": [
+      "African American",
+      "Enrolled or planning to enroll in an accredited college or university",
+      "US citizen",
+      "Minimum 3.0 GPA",
+      "Community involvement and leadership",
+      "Financial need demonstrated"
+    ],
+    "url": "https://nul.org/scholarships",
+    "tags": ["african-american", "minority", "leadership", "community-service", "need-based", "undergraduate"]
+  },
+  {
+    "id": "dod-stem",
+    "name": "DoD STEM Scholarship",
+    "organization": "US Department of Defense",
+    "amount": "Full tuition + stipend",
+    "deadline": "December",
+    "description": "Provides full scholarships for students in STEM fields who commit to working for the Department of Defense after graduation.",
+    "requirements": [
+      "US citizen",
+      "Enrolled or accepted in a STEM bachelor's or graduate program",
+      "Minimum 3.0 GPA",
+      "Ability to obtain a security clearance",
+      "Commitment to work for DoD after graduation"
+    ],
+    "url": "https://dodstem.us/programs/scholarship",
+    "tags": ["stem", "government", "national-security", "engineering", "computer-science", "full-ride", "undergraduate", "graduate"]
+  },
+  {
+    "id": "ula-stem",
+    "name": "United Launch Alliance STEM Scholarship",
+    "organization": "United Launch Alliance (ULA)",
+    "amount": "$2,500",
+    "deadline": "March 31",
+    "description": "Supports undergraduate students in STEM fields related to aerospace and defense, encouraging careers in the space launch industry.",
+    "requirements": [
+      "US citizen",
+      "Sophomore, junior, or senior",
+      "STEM major (aerospace engineering, mechanical engineering, electrical engineering, computer science, etc.)",
+      "Minimum 3.0 GPA",
+      "Interest in aerospace and defense industry"
+    ],
+    "url": "https://www.ulalaunch.com/explore/stem-education/scholarships",
+    "tags": ["aerospace", "engineering", "stem", "defense", "computer-science", "undergraduate"]
+  },
+  {
+    "id": "society-physics-students",
+    "name": "Society of Physics Students Scholarship",
+    "organization": "Society of Physics Students (SPS)",
+    "amount": "$2,000 – $5,000",
+    "deadline": "March 15",
+    "description": "Supports physics students who demonstrate academic achievement and active participation in the physics community through SPS.",
+    "requirements": [
+      "SPS member",
+      "Junior or senior physics major",
+      "Minimum 3.0 GPA",
+      "Active participation in SPS chapter",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.spsnational.org/programs/scholarships",
+    "tags": ["physics", "stem", "science", "undergraduate", "junior", "senior"]
+  },
+  {
+    "id": "math-association-america",
+    "name": "MAA Scholarship Programs",
+    "organization": "Mathematical Association of America",
+    "amount": "$3,000 – $5,000",
+    "deadline": "February",
+    "description": "Supports students pursuing mathematics and related fields. Multiple programs for underrepresented students in math.",
+    "requirements": [
+      "Mathematics or statistics major",
+      "Enrolled in an accredited college or university",
+      "Minimum 3.0 GPA",
+      "Some programs prioritize women and underrepresented minorities",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.maa.org/programs-and-communities/students/scholarships",
+    "tags": ["mathematics", "statistics", "stem", "women", "minority", "undergraduate"]
+  },
+  {
+    "id": "maldef-scholarship",
+    "name": "MALDEF Law School Scholarship",
+    "organization": "Mexican American Legal Defense and Educational Fund",
+    "amount": "Varies",
+    "deadline": "March",
+    "description": "Supports Latino law students who are committed to serving the Latino community. Includes leadership development and mentorship.",
+    "requirements": [
+      "Hispanic/Latino",
+      "Enrolled in or accepted to an accredited law school",
+      "Demonstrated commitment to civil rights and the Latino community",
+      "US citizen or DACA recipient"
+    ],
+    "url": "https://www.maldef.org/leadership/scholarship",
+    "tags": ["law", "hispanic", "latino", "civil-rights", "graduate", "community-service"]
+  },
+  {
+    "id": "ada-dental-scholarship",
+    "name": "ADA Foundation Dental Scholarship",
+    "organization": "American Dental Association Foundation",
+    "amount": "$2,500 – $5,000",
+    "deadline": "October",
+    "description": "Supports dental students demonstrating financial need and academic excellence. Promotes access to dental education for all students.",
+    "requirements": [
+      "Enrolled in a dental program (D.D.S. or D.M.D.)",
+      "US citizen or permanent resident",
+      "Minimum 3.0 GPA",
+      "Financial need demonstrated",
+      "Second-year dental student or above"
+    ],
+    "url": "https://www.adafoundation.org/en/how-we-help/dental-scholarships",
+    "tags": ["dental", "healthcare", "medicine", "need-based", "graduate", "professional"]
+  },
+  {
+    "id": "aha-nursing",
+    "name": "American Heart Association Scientific Development Grant for Nursing",
+    "organization": "American Heart Association",
+    "amount": "Up to $77,000 over 2 years",
+    "deadline": "Varies",
+    "description": "Supports nurse scientists conducting independent cardiovascular or cerebrovascular research. Promotes nursing research in heart health.",
+    "requirements": [
+      "Registered Nurse with a doctoral degree or doctoral student",
+      "US citizen or permanent resident",
+      "Conducting cardiovascular or cerebrovascular research",
+      "Affiliated with an AHA-eligible institution"
+    ],
+    "url": "https://professional.heart.org/en/research-programs",
+    "tags": ["nursing", "healthcare", "research", "graduate", "cardiovascular"]
+  },
+  {
+    "id": "procter-gamble",
+    "name": "Procter & Gamble Scholarship",
+    "organization": "Procter & Gamble",
+    "amount": "$3,000",
+    "deadline": "March",
+    "description": "Supports multicultural students pursuing degrees in business, engineering, or IT. P&G values diversity and builds future business and tech leaders.",
+    "requirements": [
+      "African American, Hispanic/Latino, Native American, or Asian",
+      "US citizen or permanent resident",
+      "Sophomore or junior",
+      "Business, engineering, IT, or related major",
+      "Minimum 3.0 GPA"
+    ],
+    "url": "https://us.pg.com/diversity-inclusion/pg-scholarships",
+    "tags": ["business", "engineering", "technology", "minority", "african-american", "hispanic", "asian-american", "undergraduate"]
+  },
+  {
+    "id": "naacp-willems",
+    "name": "NAACP Willems Scholarship",
+    "organization": "NAACP",
+    "amount": "$3,000/year",
+    "deadline": "April",
+    "description": "Supports African American students pursuing engineering, chemistry, physics, or mathematics degrees.",
+    "requirements": [
+      "African American",
+      "US citizen",
+      "Junior or senior undergraduate or graduate student",
+      "Engineering, chemistry, physics, or mathematics major",
+      "Minimum 3.0 GPA",
+      "NAACP member"
+    ],
+    "url": "https://naacp.org/find-resources/scholarships-awards-internships",
+    "tags": ["african-american", "minority", "stem", "engineering", "chemistry", "physics", "mathematics", "undergraduate", "graduate"]
+  },
+  {
+    "id": "rotary-foundation",
+    "name": "Rotary Foundation Global Grants",
+    "organization": "Rotary Foundation",
+    "amount": "$30,000+",
+    "deadline": "Varies by district",
+    "description": "Supports graduate-level study or research that aligns with Rotary's areas of focus: peace and conflict resolution, disease prevention, water, economic development, etc.",
+    "requirements": [
+      "Affiliated with Rotary (or sponsored by a Rotary club)",
+      "Graduate student or planning graduate study",
+      "Study or research must align with Rotary's focus areas",
+      "Studying abroad in a different country"
+    ],
+    "url": "https://www.rotary.org/en/our-programs/grants",
+    "tags": ["graduate", "international", "public-service", "community-service", "peace", "global"]
+  },
+  {
+    "id": "soros-new-americans",
+    "name": "Paul & Daisy Soros Fellowships for New Americans",
+    "organization": "Paul & Daisy Soros Foundation",
+    "amount": "$90,000 (up to $25,000 tuition + $20,000 stipend/year for 2 years)",
+    "deadline": "November",
+    "description": "Supports immigrants and children of immigrants who are pursuing graduate education and contributing to US society.",
+    "requirements": [
+      "New American (immigrant or child of immigrants)",
+      "US citizen, green card holder, or DACA recipient",
+      "Under 31 years old",
+      "Enrolled in or accepted to a graduate degree program",
+      "Strong academic and leadership record"
+    ],
+    "url": "https://www.pdsoros.org",
+    "tags": ["immigrant", "graduate", "leadership", "new-american", "diverse-background"]
+  },
+  {
+    "id": "american-meteorological",
+    "name": "AMS Minority Scholarships",
+    "organization": "American Meteorological Society",
+    "amount": "$3,000/year",
+    "deadline": "February 8",
+    "description": "Encourages minority students entering their freshman year of college to pursue careers in the atmospheric and related oceanic and hydrologic sciences.",
+    "requirements": [
+      "African American, Hispanic, or Native American",
+      "High school senior entering college",
+      "Planning to major in atmospheric science, meteorology, oceanography, hydrology, or related",
+      "Minimum 3.0 GPA",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.ametsoc.org/ams/index.cfm/information-for/students/ams-scholarships-and-fellowships",
+    "tags": ["atmospheric-science", "meteorology", "stem", "minority", "african-american", "hispanic", "native-american", "high-school-senior"]
+  },
+  {
+    "id": "society-actuaries",
+    "name": "Society of Actuaries Scholarship",
+    "organization": "Society of Actuaries / Casualty Actuarial Society",
+    "amount": "$5,000",
+    "deadline": "May 1",
+    "description": "Supports minority students pursuing actuarial science or related mathematics/statistics degrees.",
+    "requirements": [
+      "African American, Hispanic, or Native American",
+      "Full-time undergraduate student",
+      "Mathematics, statistics, actuarial science, or related major",
+      "Minimum 3.0 GPA",
+      "US citizen or permanent resident"
+    ],
+    "url": "https://www.soa.org/programs/scholarship",
+    "tags": ["actuarial-science", "mathematics", "statistics", "business", "minority", "african-american", "hispanic", "native-american", "undergraduate"]
+  },
+  {
+    "id": "first-robotics-scholarship",
+    "name": "FIRST Scholarship Database",
+    "organization": "FIRST Robotics Competition",
+    "amount": "Varies ($1,000 – $100,000+)",
+    "deadline": "Varies",
+    "description": "FIRST partners with over 200 sponsors to offer scholarships exclusively to FIRST alumni. Covers STEM, arts, business, and more.",
+    "requirements": [
+      "FIRST alum (participated in FRC, FTC, FLL, or Jr. FLL)",
+      "High school senior or recent graduate",
+      "Specific GPA and major requirements vary by sponsor",
+      "Most require US citizenship"
+    ],
+    "url": "https://firstinspires.org/alumni/scholarship-opportunities",
+    "tags": ["robotics", "stem", "engineering", "computer-science", "high-school-senior", "first-robotics"]
+  },
+  {
+    "id": "college-board-opportunity",
+    "name": "Opportunity Scholarships",
+    "organization": "College Board",
+    "amount": "$500 – $40,000",
+    "deadline": "Varies",
+    "description": "College Board's scholarship database connects students with hundreds of scholarships through their BigFuture platform, including their own opportunity scholarship for active users.",
+    "requirements": [
+      "High school student",
+      "Varies by individual scholarship",
+      "Many require financial need",
+      "US student"
+    ],
+    "url": "https://bigfuture.collegeboard.org/scholarships",
+    "tags": ["high-school", "need-based", "merit", "diverse-categories"]
+  },
+  {
+    "id": "tx-application-assistance",
+    "name": "Texas Public Education Grant (TPEG)",
+    "organization": "Texas Higher Education Coordinating Board",
+    "amount": "Varies by institution",
+    "deadline": "Varies by institution (FAFSA-based)",
+    "description": "Need-based grant for Texas residents attending Texas public colleges and universities. Based on FAFSA and financial need.",
+    "requirements": [
+      "Texas resident",
+      "Enrolled at a Texas public college or university",
+      "Demonstrated financial need (submit FAFSA)",
+      "Making satisfactory academic progress"
+    ],
+    "url": "https://www.highered.texas.gov/institutional-resources-programs/student-financial-aid-programs",
+    "tags": ["texas", "state-based", "need-based", "grant", "undergraduate"]
+  },
+  {
+    "id": "cal-grant",
+    "name": "Cal Grant",
+    "organization": "California Student Aid Commission",
+    "amount": "Up to full tuition (varies by institution type)",
+    "deadline": "March 2",
+    "description": "California's main state-funded scholarship program. Cal Grant A covers tuition and fees at UC, CSU, or private colleges. Cal Grant B provides a living allowance for low-income students.",
+    "requirements": [
+      "California resident",
+      "High school senior or recent graduate, or community college transfer",
+      "Demonstrated financial need (submit FAFSA or Dream Act Application)",
+      "Minimum GPA (2.0 for Cal Grant B, 3.0 for Cal Grant A)",
+      "Under age 28 (some exceptions)"
+    ],
+    "url": "https://www.csac.ca.gov/cal-grants",
+    "tags": ["california", "state-based", "need-based", "grant", "undergraduate", "transfer"]
+  },
+  {
+    "id": "fl-bright-futures",
+    "name": "Florida Bright Futures Scholarship",
+    "organization": "Florida Department of Education",
+    "amount": "75–100% of tuition and fees (depending on award level)",
+    "deadline": "August 31 of high school graduation year",
+    "description": "Florida's merit-based scholarship program for graduating high school seniors. Three award levels based on GPA, test scores, and community service hours.",
+    "requirements": [
+      "Florida resident",
+      "High school senior in a Florida high school",
+      "Minimum 3.0 GPA (Florida Academic Scholars requires 3.5+)",
+      "Required community service hours (100 hours for Florida Academic Scholars)",
+      "SAT 1290+ or ACT 29+ for top award tier",
+      "Planning to attend a Florida college or university"
+    ],
+    "url": "https://www.floridastudentfinancialaidsg.org/SAPHome/SAPHome",
+    "tags": ["florida", "state-based", "merit", "high-school-senior", "community-service"]
+  },
+  {
+    "id": "ny-excelsior",
+    "name": "Excelsior Scholarship",
+    "organization": "New York State Higher Education Services Corporation",
+    "amount": "Remaining tuition after other grants (covers gap)",
+    "deadline": "July 21",
+    "description": "Makes SUNY and CUNY tuition-free for eligible New York families. Combined with federal and state grants to cover remaining tuition costs.",
+    "requirements": [
+      "New York State resident",
+      "Family income under $125,000/year",
+      "Enrolled full-time at a SUNY or CUNY institution",
+      "Complete 30 credits per year",
+      "US citizen or eligible non-citizen",
+      "Commit to live and work in New York for the same number of years as the award"
+    ],
+    "url": "https://www.hesc.ny.gov/pay-for-college/financial-aid/types-of-financial-aid/nys-grants-scholarships-awards/the-excelsior-scholarship.html",
+    "tags": ["new-york", "state-based", "need-based", "tuition-free", "suny", "cuny", "undergraduate"]
+  }
+]
